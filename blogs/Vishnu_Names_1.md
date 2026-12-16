@@ -24,17 +24,6 @@ Each name offers a different way of approaching the nature of Vishnu: as the uni
 
 The meanings presented here are brief introductory explanations. Many names have additional linguistic, philosophical and theological interpretations across different Hindu traditions.
 
----
----
-title: "Sri Vishnu Sahasranama Stotram – Verses 1–12"
-excerpt: "The first twelve verses of the Vishnu Sahasranama, with Sanskrit, IAST transliteration, and the traditional numbering of the names."
-created_at: "16-12-2026"
-keywords: ["Vishnu Sahasranama", "Vishnu Sahasranamam", "Sanskrit", "IAST", "1000 Names of Vishnu"]
----
-
-# श्रीविष्णुसहस्रनामस्तोत्रम्
-# Sri Vishnu Sahasranama Stotram
-
 ## Verses 1–12
 
 *The Sanskrit verses and their sequence follow the edition of Swami Krishnananda. The individual name numbers follow the numbering used in our book's commentary.*
