@@ -324,5 +324,588 @@ amoghaḥ puṇḍarīkākṣo vṛṣakarmā vṛṣākṛtiḥ ||
 114. **Vṛṣākṛtiḥ** — The One who assumes form for the sake of Dharma.
 
 ---
+## Verses 13–24
 
+### श्लोक १३ — Verse 13
 
+रुद्रो¹¹⁴ बहुशिरा¹¹⁵ बभ्रुः¹¹⁶ विश्वयोनिः¹¹⁷ शुचिश्रवाः¹¹⁸ ।
+अमृतः¹¹⁹ शाश्वतस्थाणुः¹²⁰ वरारोहः¹²¹ महातपाः¹²² ॥
+
+**IAST**
+
+rudro bahuśirā babhrur viśvayoniḥ śuciśravāḥ |
+amṛtaḥ śāśvatasthāṇur varāroho mahātapāḥ ||
+
+**Names**
+
+114. **Rudraḥ** — The One who makes beings cry at the time of cosmic dissolution.
+115. **Bahuśirāḥ** — The One with innumerable heads.
+116. **Babhruḥ** — The One who governs and supports the world.
+117. **Viśvayoniḥ** — The Source of the Universe.
+118. **Śuciśravāḥ** — The One whose names and glories are pure and purifying to hear.
+119. **Amṛtaḥ** — The Immortal One.
+120. **Śāśvatasthāṇuḥ** — The Eternal and Unchanging One.
+121. **Varārohaḥ** — The One whose abode grants the highest blessings.
+122. **Mahātapāḥ** — The One of supreme knowledge and austerity.
+
+---
+
+### श्लोक १४ — Verse 14
+
+सर्वगः¹²³ सर्वविद्भानुः¹²⁴ विष्वक्सेनः¹²⁵ जनार्दनः¹²⁶ ।
+वेदः¹²⁷ वेदवित्¹²⁸ अव्यङ्गः¹²⁹ वेदाङ्गः¹³⁰ वेदवित्¹³¹ कविः¹³² ॥
+
+**IAST**
+
+sarvagaḥ sarvavidbhānur viṣvakṣeno janārdanaḥ |
+vedo vedavid avyaṅgo vedāṅgo vedavit kaviḥ ||
+
+**Names**
+
+123. **Sarvagaḥ** — The All-pervading One.
+124. **Sarvavidbhānuḥ** — The Omniscient and Effulgent One.  
+125. **Viṣvakṣenaḥ** — The One before whom the armies of the Asuras are scattered.
+126. **Janārdanaḥ** — The One who chastises the wicked and protects beings.
+127. **Vedaḥ** — The Veda; the One who is the embodiment of Vedic knowledge.
+128. **Vedavit** — The Knower of the Vedas and their meaning.
+129. **Avyaṅgaḥ** — The One who is free from all defects.
+130. **Vedāṅgaḥ** — The One for whom the Vedas are as limbs.
+131. **Vedavit** — The Knower of all the Vedas.
+132. **Kaviḥ** — The Seer; the One who knows all.
+
+---
+
+### श्लोक १५ — Verse 15
+
+लोकाध्यक्षः¹³³ सुराध्यक्षः¹³⁴ धर्माध्यक्षः¹³⁵ कृताकृतः¹³⁶ ।
+चतुरात्मा¹³⁷ चतुर्व्यूहः¹³⁸ चतुर्दंष्ट्रः¹³⁹ चतुर्भुजः¹⁴⁰ ॥
+
+**IAST**
+
+lokādhyakṣaḥ surādhyakṣo dharmādhyakṣaḥ kṛtākṛtaḥ |
+caturātmā caturvyūhaś caturdaṃṣṭraś caturbhujaḥ ||
+
+**Names**
+
+133. **Lokādhyakṣaḥ** — The Lord and Witness of all worlds.
+134. **Surādhyakṣaḥ** — The Lord of the Devas.
+135. **Dharmādhyakṣaḥ** — The Overseer of Dharma; the Knower of virtue and vice.
+136. **Kṛtākṛtaḥ** — The One who is both the manifest world and its unmanifest cause.
+137. **Caturātmā** — The One who manifests in four forms.
+138. **Caturvyūhaḥ** — The One who assumes a fourfold manifestation.
+139. **Caturdaṃṣṭraḥ** — The One with four fangs, as in His Narasiṃha form.
+140. **Caturbhujaḥ** — The Four-armed One.
+
+---
+
+### श्लोक १६ — Verse 16
+
+भ्राजिष्णुः¹⁴¹ भोजनम्¹⁴² भोक्ता¹⁴³ सहिष्णुः¹⁴⁴ जगदादिजः¹⁴⁵ ।
+अनघः¹⁴⁶ विजयः¹⁴⁷ जेता¹⁴⁸ विश्वयोनिः¹⁴⁹ पुनर्वसुः¹⁵⁰ ॥
+
+**IAST**
+
+bhrājiṣṇur bhojanaṃ bhoktā sahiṣṇur jagadādijaḥ |
+anagho vijayo jetā viśvayoniḥ punarvasuḥ ||
+
+**Names**
+
+141. **Bhrājiṣṇuḥ** — The One who is pure luminosity.
+142. **Bhojanam** — The Object of enjoyment; Prakṛti or Māyā.
+143. **Bhoktā** — The Enjoyer.
+144. **Sahiṣṇuḥ** — The Forbearing One; the Subduer of hostile forces.
+145. **Jagadādijaḥ** — The One who appeared at the beginning of the Universe.
+146. **Anaghaḥ** — The Sinless One.
+147. **Vijayaḥ** — The Victorious One.
+148. **Jetā** — The Conqueror of all.
+149. **Viśvayoniḥ** — The Source of the Universe.
+150. **Punarvasuḥ** — The One who dwells again and again in all beings.
+
+---
+
+### श्लोक १७ — Verse 17
+
+उपेन्द्रः¹⁵¹ वामनः¹⁵² प्रांशुः¹⁵³ अमोघः¹⁵⁴ शुचिः¹⁵⁵ ऊर्जितः¹⁵⁶ ।
+अतीन्द्रः¹⁵⁷ सङ्ग्रहः¹⁵⁸ सर्गः¹⁵⁹ धृतात्मा¹⁶⁰ नियमः¹⁶¹ यमः¹⁶² ॥
+
+**IAST**
+
+upendro vāmanaḥ prāṃśur amoghaḥ śucir ūrjitaḥ |
+atīndraḥ saṅgrahaḥ sargo dhṛtātmā niyamo yamaḥ ||
+
+**Names**
+
+151. **Upendraḥ** — The Younger Brother of Indra.
+152. **Vāmanaḥ** — The Dwarf Incarnation.
+153. **Prāṃśuḥ** — The Tall and Lofty One.
+154. **Amoghaḥ** — The One whose actions never go in vain.
+155. **Śuciḥ** — The Pure One; the Purifier.
+156. **Ūrjitaḥ** — The One of infinite strength.
+157. **Atīndraḥ** — The One who transcends Indra.
+158. **Saṅgrahaḥ** — The One who gathers and contains the universe.
+159. **Sargaḥ** — The Source of creation.
+160. **Dhṛtātmā** — The One established in His own unchanging nature.
+161. **Niyamaḥ** — The Ordainer; the One who assigns beings their respective functions.
+162. **Yamaḥ** — The Controller and Regulator of all.
+
+---
+
+### श्लोक १८ — Verse 18
+
+वेद्यः¹⁶³ वैद्यः¹⁶⁴ सदायोगी¹⁶⁵ वीरहा¹⁶⁶ माधवः¹⁶⁷ मधुः¹⁶⁸ ।
+अतीन्द्रियः¹⁶⁹ महामायः¹⁷⁰ महोत्साहः¹⁷¹ महाबलः¹⁷² ॥
+
+**IAST**
+
+vedyo vaidyaḥ sadāyogī vīrahā mādhavo madhuḥ |
+atīndriyo mahāmāyo mahotsāho mahābalaḥ ||
+
+**Names**
+
+163. **Vedyaḥ** — The One who is to be known.
+164. **Vaidyaḥ** — The Knower of all branches of knowledge.
+165. **Sadāyogī** — The Eternal Yogi.
+166. **Vīrahā** — The Destroyer of mighty adversaries.
+167. **Mādhavaḥ** — The Lord of Mā; the Lord of Lakṣmī.
+168. **Madhuḥ** — The One who is sweet and bliss-giving like honey.
+169. **Atīndriyaḥ** — The One beyond the senses.
+170. **Mahāmāyaḥ** — The Great Master of Māyā.
+171. **Mahotsāhaḥ** — The One of immense energy and endeavour.
+172. **Mahābalaḥ** — The One of supreme strength.
+
+---
+
+### श्लोक १९ — Verse 19
+
+महाबुद्धिः¹⁷³ महावीर्यः¹⁷⁴ महाशक्तिः¹⁷⁵ महाद्युतिः¹⁷⁶ ।
+अनिर्देश्यवपुः¹⁷⁷ श्रीमान्¹⁷⁸ अमेयात्मा¹⁷⁹ महाद्रिधृक्¹⁸⁰ ॥
+
+**IAST**
+
+mahābuddhir mahāvīryo mahāśaktir mahādyutiḥ |
+anirdeśyavapuḥ śrīmān ameyātmā mahādridhṛk ||
+
+**Names**
+
+173. **Mahābuddhiḥ** — The One of supreme intelligence.
+174. **Mahāvīryaḥ** — The One of immense power and energy.
+175. **Mahāśaktiḥ** — The One of great strength and capacity.
+176. **Mahādyutiḥ** — The One of supreme splendour.
+177. **Anirdeśyavapuḥ** — The One whose form cannot be defined or described.
+178. **Śrīmān** — The Possessor of all auspiciousness and prosperity.
+179. **Ameyātmā** — The One whose nature cannot be measured.
+180. **Mahādridhṛk** — The One who supports the great mountains.
+
+---
+
+### श्लोक २० — Verse 20
+
+महेष्वासः¹⁸¹ महीभर्ता¹⁸² श्रीनिवासः¹⁸³ सतां गतिः¹⁸⁴ ।
+अनिरुद्धः¹⁸⁵ सुरानन्दः¹⁸⁶ गोविन्दः¹⁸⁷ गोविदां पतिः¹⁸⁸ ॥
+
+**IAST**
+
+maheṣvāso mahībhartā śrīnivāsaḥ satāṃ gatiḥ |
+aniruddhaḥ surānando govindo govidāṃ patiḥ ||
+
+**Names**
+
+181. **Maheṣvāsaḥ** — The Bearer of the Great Bow.
+182. **Mahībhartā** — The Supporter of the Earth.
+183. **Śrīnivāsaḥ** — The Abode of Śrī; the One on whose chest Lakṣmī dwells.
+184. **Satāṃ gatiḥ** — The Refuge and Supreme Goal of the righteous.
+185. **Aniruddhaḥ** — The Unobstructed One.
+186. **Surānandaḥ** — The One who brings joy to the Devas.
+187. **Govindaḥ** — The Protector and Knower of the Earth; Govinda.
+188. **Govidāṃ patiḥ** — The Lord of those who know the Vedas and sacred knowledge.
+
+---
+
+### श्लोक २१ — Verse 21
+
+मरीचिः¹⁸⁹ दमन्¹⁹⁰ हंसः¹⁹¹ सुपर्णः¹⁹² भुजगोत्तमः¹⁹³ ।
+हिरण्यनाभः¹⁹⁴ सुतपाः¹⁹⁵ पद्मनाभः¹⁹⁶ प्रजापतिः¹⁹⁷ ॥
+
+**IAST**
+
+marīcir damano haṃsaḥ suparṇo bhujagottamaḥ |
+hiraṇyanābhaḥ sutapāḥ padmanābhaḥ prajāpatiḥ ||
+
+**Names**
+
+189. **Marīciḥ** — The Radiance; the Supreme Light.
+190. **Damanaḥ** — The Subduer; the One who restrains the unrighteous.
+191. **Haṃsaḥ** — The Swan; the One who removes the fear of worldly existence.
+192. **Suparṇaḥ** — The One with beautiful wings.
+193. **Bhujagottamaḥ** — The Supreme among serpents; the Lord of Śeṣa.
+194. **Hiraṇyanābhaḥ** — The One with the Golden Navel.
+195. **Sutapāḥ** — The One of excellent austerities.
+196. **Padmanābhaḥ** — The Lotus-navelled One.
+197. **Prajāpatiḥ** — The Lord and Father of all beings.
+
+---
+
+### श्लोक २२ — Verse 22
+
+अमृत्युः¹⁹⁸ सर्वदृक्¹⁹⁹ सिंहः²⁰⁰ सन्धाता²⁰¹ सन्धिमान्²⁰² स्थिरः²⁰³ ।
+अजः²⁰⁴ दुर्मर्षणः²⁰⁵ शास्ता²⁰⁶ विश्रुतात्मा²⁰⁷ सुरारिहा²⁰⁸ ॥
+
+**IAST**
+
+amṛtyuḥ sarvadṛk siṃhaḥ sandhātā sandhimān sthiraḥ |
+ajo durmarṣaṇaḥ śāstā viśrutātmā surārihā ||
+
+**Names**
+
+198. **Amṛtyuḥ** — The One beyond death.
+199. **Sarvadṛk** — The All-seeing One.
+200. **Siṃhaḥ** — The Lion; the Destroyer of evil.
+201. **Sandhātā** — The One who unites beings with the results of their actions.
+202. **Sandhimān** — The One who experiences the fruits of actions.
+203. **Sthiraḥ** — The Steadfast and Unchanging One.
+204. **Ajaḥ** — The Unborn One.
+205. **Durmarṣaṇaḥ** — The One whose power cannot be endured by adversaries.
+206. **Śāstā** — The Teacher and Ruler; the One who instructs all.
+207. **Viśrutātmā** — The One whose nature is widely known through the scriptures.
+208. **Surārihā** — The Destroyer of the enemies of the Devas.
+
+---
+
+### श्लोक २३ — Verse 23
+
+गुरुः²⁰⁹ गुरुतमः²¹⁰ धाम²¹¹ सत्यः²¹² सत्यपराक्रमः²¹³ ।
+निमिषः²¹⁴ अनिमिषः²¹⁵ स्रग्वी²¹⁶ वाचस्पतिरुदारधीः²¹⁷ ॥
+
+**IAST**
+
+gurur gurutamo dhāma satyaḥ satyaparākramaḥ |
+nimiṣo 'nimiṣaḥ sragvī vācaspatir udāradhīḥ ||
+
+**Names**
+
+209. **Guruḥ** — The Teacher; the Supreme Spiritual Guide.
+210. **Gurutamaḥ** — The Greatest Teacher.
+211. **Dhāma** — The Supreme Light; the Abode of all.
+212. **Satyaḥ** — The Truth; the One whose nature is Truth.
+213. **Satyaparākramaḥ** — The One of unfailing valour.
+214. **Nimiṣaḥ** — The One whose eyes close in yogic repose.
+215. **Animiṣaḥ** — The Ever-awake One.
+216. **Sragvī** — The One who wears the divine garland.
+217. **Vācaspatirudāradhīḥ** — The Lord of Speech and the One of vast intelligence.
+
+---
+
+### श्लोक २४ — Verse 24
+
+अग्रणीः²¹⁸ ग्रामणीः²¹⁹ श्रीमान्²²⁰ न्यायः²²¹ नेता²²² समीरणः²²³ ।
+सहस्रमूर्धा²²⁴ विश्वात्मा²²⁵ सहस्राक्षः²²⁶ सहस्रपात्²²⁷ ॥
+
+**IAST**
+
+agraṇīr grāmaṇīḥ śrīmān nyāyo netā samīraṇaḥ |
+sahasramūrdhā viśvātmā sahasrākṣaḥ sahasrapāt ||
+
+**Names**
+
+218. **Agraṇīḥ** — The Leader; the One who leads seekers to liberation.
+219. **Grāmaṇīḥ** — The Leader of all beings.
+220. **Śrīmān** — The Resplendent One; the Possessor of all auspiciousness.
+221. **Nyāyaḥ** — The Principle of Reason and Justice.
+222. **Netā** — The Guide; the One who leads the universe.
+223. **Samīraṇaḥ** — The Life-giving Breath; the One who sustains all beings.
+224. **Sahasramūrdhā** — The One with a thousand heads.
+225. **Viśvātmā** — The Soul of the Universe.
+226. **Sahasrākṣaḥ** — The One with a thousand eyes.
+227. **Sahasrapāt** — The One with a thousand feet.
+
+---
+
+## Verses 25–36
+
+### श्लोक २५ — Verse 25
+
+आवर्तनो²²⁸ निवृत्तात्मा²²⁹ संवृतः²³⁰ सम्प्रमर्दनः²³¹ ।
+अहः संवर्तको²³² वह्निः²³³ अनिलो²³⁴ धरणीधरः²³⁵ ॥
+
+**IAST**
+
+āvartano nivṛttātmā saṃvṛtaḥ saṃpramardanaḥ |
+ahaḥ-saṃvartako vahnir anilo dharaṇīdharaḥ ||
+
+**Names**
+
+228. **Āvartanaḥ** — The One who turns the wheel of worldly existence.
+229. **Nivṛttātmā** — The One whose nature is untouched by worldly bondage.
+230. **Saṃvṛtaḥ** — The One who is veiled by cosmic ignorance.
+231. **Saṃpramardanaḥ** — The One who destroys beings through His manifestations of power.
+232. **Ahaḥ-saṃvartakaḥ** — The One who regulates the succession of day and night.
+233. **Vahniḥ** — The One who carries sacrificial offerings to the Devas.
+234. **Anilaḥ** — The One who has no fixed abode.
+235. **Dharaṇīdharaḥ** — The Supporter of the Earth and the worlds.
+
+---
+
+### श्लोक २६ — Verse 26
+
+सुप्रसादः²³⁶ प्रसन्नात्मा²³⁷ विश्वधृक्²³⁸ विश्वभुक्²³⁹ विभुः²⁴⁰ ।
+सत्कर्ता²⁴¹ सत्कृतः²⁴² साधुः²⁴³ जह्नुः²⁴⁴ नारायणः²⁴⁵ नरः²⁴⁶ ॥
+
+**IAST**
+
+suprasādaḥ prasannātmā viśvadhṛg viśvabhug vibhuḥ |
+satkartā satkṛtaḥ sādhur jahnur nārāyaṇo naraḥ ||
+
+**Names**
+
+236. **Suprasādaḥ** — The One whose grace is extraordinarily benevolent.
+237. **Prasannātmā** — The One whose nature is untouched by Rajas and Tamas.
+238. **Viśvadhṛk** — The One who supports the universe.
+239. **Viśvabhuk** — The One who enjoys, consumes or protects the worlds.
+240. **Vibhuḥ** — The One who assumes innumerable forms.
+241. **Satkartā** — The One who bestows benefits and honours the worthy.
+242. **Satkṛtaḥ** — The One who is worshipped by those worthy of worship.
+243. **Sādhuḥ** — The Righteous One; the One who acts according to Dharma.
+244. **Jahnuḥ** — The One who absorbs all beings into Himself at dissolution.
+245. **Nārāyaṇaḥ** — The One who has all beings as His abode.
+246. **Naraḥ** — The Eternal Supreme Self; the One who directs all things.
+
+---
+
+### श्लोक २७ — Verse 27
+
+असङ्ख्येयो²⁴⁷ अप्रमेयात्मा²⁴⁸ विशिष्टः²⁴⁹ शिष्टकृत्²⁵⁰ शुचिः²⁵¹ ।
+सिद्धार्थः²⁵² सिद्धसङ्कल्पः²⁵³ सिद्धिदः²⁵⁴ सिद्धिसाधनः²⁵⁵ ॥
+
+**IAST**
+
+asaṅkhyeyo 'prameyātmā viśiṣṭaḥ śiṣṭakṛc chuciḥ |
+siddhārthaḥ siddhasaṅkalpaḥ siddhidaḥ siddhisādhanaḥ ||
+
+**Names**
+
+247. **Asaṅkhyeyaḥ** — The One beyond all counting and enumeration.
+248. **Aprameyātmā** — The One whose nature cannot be measured by any means of knowledge.
+249. **Viśiṣṭaḥ** — The Distinguished One; the One who excels all.
+250. **Śiṣṭakṛt** — The One who governs all; the Protector of the virtuous.
+251. **Śuciḥ** — The Pure One.
+252. **Siddhārthaḥ** — The One whose purposes are always fulfilled.
+253. **Siddhasaṅkalpaḥ** — The One whose resolutions are always fulfilled.
+254. **Siddhidaḥ** — The Bestower of spiritual accomplishment.
+255. **Siddhisādhanaḥ** — The One who brings worthy endeavours to fulfilment.
+
+---
+
+### श्लोक २८ — Verse 28
+
+वृषाही²⁵⁶ वृषभः²⁵⁷ विष्णुः²⁵⁸ वृषपर्वा²⁵⁹ वृषोदरः²⁶⁰ ।
+वर्धनो²⁶¹ वर्धमानश्च²⁶² विविक्तः²⁶³ श्रुतिसागरः²⁶⁴ ॥
+
+**IAST**
+
+vṛṣāhī vṛṣabho viṣṇur vṛṣaparvā vṛṣodaraḥ |
+vardhano vardhamānaś ca viviktaḥ śrutisāgaraḥ ||
+
+**Names**
+
+256. **Vṛṣāhī** — The One who possesses and upholds Dharma.
+257. **Vṛṣabhaḥ** — The One who showers blessings upon devotees.
+258. **Viṣṇuḥ** — The All-pervading One.
+259. **Vṛṣaparvā** — The One who provides the stages of Dharma leading to the Supreme.
+260. **Vṛṣodaraḥ** — The One whose womb contains and nourishes all beings.
+261. **Vardhanaḥ** — The One who increases the joy of His devotees.
+262. **Vardhamānaḥ** — The One who expands as the universe.
+263. **Viviktaḥ** — The One who remains untouched and unaffected.
+264. **Śrutisāgaraḥ** — The Ocean into which all Vedic knowledge flows.
+
+---
+
+### श्लोक २९ — Verse 29
+
+सुभुजः²⁶⁵ दुर्धरः²⁶⁶ वाग्मी²⁶⁷ महेन्द्रः²⁶⁸ वसुदः²⁶⁹ वसुः²⁷⁰ ।
+नैकरूपः²⁷¹ बृहद्रूपः²⁷² शिपिविष्टः²⁷³ प्रकाशनः²⁷⁴ ॥
+
+**IAST**
+
+subhujo durdharo vāgmī mahendro vasudo vasuḥ |
+naikarūpo bṛhadrūpaḥ śipiviṣṭaḥ prakāśanaḥ ||
+
+**Names**
+
+265. **Subhujaḥ** — The One with beautiful and powerful arms that protect the worlds.
+266. **Durdharaḥ** — The One who sustains the universe, which none other can bear.
+267. **Vāgmī** — The One from whom the words of the Vedas proceed.
+268. **Mahendraḥ** — The Great Lord; the Supreme Being.
+269. **Vasudaḥ** — The Bestower of wealth and prosperity.
+270. **Vasuḥ** — The One who dwells in all beings and is Himself the source of all wealth.
+271. **Naikarūpaḥ** — The One who assumes innumerable forms.
+272. **Bṛhadrūpaḥ** — The One of immense and universal form.
+273. **Śipiviṣṭaḥ** — The One who pervades all beings and sacrificial manifestations.
+274. **Prakāśanaḥ** — The One who illumines everything.
+
+---
+
+### श्लोक ३० — Verse 30
+
+ओजस्तेजोद्युतिधरः²⁷⁵ प्रकाशात्मा²⁷⁶ प्रतापनः²⁷⁷ ।
+ऋद्धः²⁷⁸ स्पष्टाक्षरः²⁷⁹ मन्त्रः²⁸⁰ चन्द्रांशुः²⁸¹ भास्करद्युतिः²⁸² ॥
+
+**IAST**
+
+ojas-tejo-dyutidharaḥ prakāśātmā pratāpanaḥ |
+ṛddhaḥ spaṣṭākṣaro mantraś candrāṃśur bhāskaradyutiḥ ||
+
+**Names**
+
+275. **Ojas-tejo-dyutidharaḥ** — The Bearer of strength, energy, valour and splendour.
+276. **Prakāśātmā** — The Radiant Self; the One whose nature is light.
+277. **Pratāpanaḥ** — The One who warms and illumines the universe.
+278. **Ṛddhaḥ** — The One who is abundant in all excellences.
+279. **Spaṣṭākṣaraḥ** — The One represented by the clearly articulated sacred syllable.
+280. **Mantraḥ** — The Sacred Mantra; the One who protects those who contemplate Him.
+281. **Candrāṃśuḥ** — The One whose rays are like those of the Moon, bringing relief and peace.
+282. **Bhāskaradyutiḥ** — The One who possesses the brilliance of the Sun.
+
+---
+
+### श्लोक ३१ — Verse 31
+
+अमृतांशूद्भवः²⁸³ भानुः²⁸⁴ शशबिन्दुः²⁸⁵ सुरेश्वरः²⁸⁶ ।
+औषधम्²⁸⁷ जगतः सेतुः²⁸⁸ सत्यधर्मपराक्रमः²⁸⁹ ॥
+
+**IAST**
+
+amṛtāṃśūdbhavo bhānuḥ śaśabinduḥ sureśvaraḥ |
+auṣadhaṃ jagataḥ setuḥ satyadharmaparākramaḥ ||
+
+**Names**
+
+283. **Amṛtāṃśūdbhavaḥ** — The One from whom the Moon arose.
+284. **Bhānuḥ** — The Radiant One; the One who shines.
+285. **Śaśabinduḥ** — The One associated with the Moon, marked by the hare-like sign.
+286. **Sureśvaraḥ** — The Lord of the Devas.
+287. **Auṣadham** — The Medicine for the great affliction of worldly existence.
+288. **Jagataḥ setuḥ** — The Bridge that enables beings to cross the ocean of worldly existence.
+289. **Satyadharmaparākramaḥ** — The One whose power and valour are grounded in Truth and Dharma.
+
+---
+
+### श्लोक ३२ — Verse 32
+
+भूतभव्यभवन्नाथः²⁹⁰ पवनः²⁹¹ पावनः²⁹² अनलः²⁹³ ।
+कामहा²⁹⁴ कामकृत्²⁹⁵ कान्तः²⁹⁶ कामः²⁹⁷ कामप्रदः²⁹⁸ प्रभुः²⁹⁹ ॥
+
+**IAST**
+
+bhūtabhavyabhavannāthaḥ pavanaḥ pāvano 'nalaḥ |
+kāmahā kāmakṛt kāntaḥ kāmaḥ kāmapradaḥ prabhuḥ ||
+
+**Names**
+
+290. **Bhūtabhavyabhavannāthaḥ** — The Lord of all beings, past, present and future.
+291. **Pavanaḥ** — The Purifier; the One who cleanses all.
+292. **Pāvanaḥ** — The One who causes movement and sustains life.
+293. **Analaḥ** — The One who receives and sustains the life-force.
+294. **Kāmahā** — The Destroyer of desire in those who seek liberation.
+295. **Kāmakṛt** — The One who fulfils the desires of pure-hearted devotees.
+296. **Kāntaḥ** — The Beautiful and Beloved One.
+297. **Kāmaḥ** — The One who is sought by those aspiring to the highest goals of life.
+298. **Kāmapradaḥ** — The Bestower of desired blessings.
+299. **Prabhuḥ** — The Supreme Lord; the One who surpasses all.
+
+---
+
+### श्लोक ३३ — Verse 33
+
+युगादिकृत्³⁰⁰ युगावर्तः³⁰¹ नैकमायः³⁰² महाशनः³⁰³ ।
+अदृश्यः³⁰⁴ व्यक्तरूपः³⁰⁵ च सहस्रजित्³⁰⁶ अनन्तजित्³⁰⁷ ॥
+
+**IAST**
+
+yugādikṛd yugāvarto naikamāyo mahāśanaḥ |
+adṛśyo vyaktarūpaś ca sahasrajid anantajit ||
+
+**Names**
+
+300. **Yugādikṛt** — The Creator of the cycles of time, beginning with the Yugas.
+301. **Yugāvartaḥ** — The One who turns the wheel of the Yugas.
+302. **Naikamāyaḥ** — The One who manifests through innumerable forms of Māyā.
+303. **Mahāśanaḥ** — The One who consumes the universe at the time of dissolution.
+304. **Adṛśyaḥ** — The One who cannot be perceived by the senses.
+305. **Vyaktarūpaḥ** — The One whose manifest form is the universe.
+306. **Sahasrajit** — The Conqueror of thousands; the One victorious over innumerable enemies.
+307. **Anantajit** — The Ever-victorious One; the One whose victory is limitless.
+
+---
+
+### श्लोक ३४ — Verse 34
+
+इष्टः³⁰⁸ अविशिष्टः³⁰⁹ शिष्टेष्टः³¹⁰ शिखण्डी³¹¹ नहुषः³¹² वृषः³¹³ ।
+क्रोधहा³¹⁴ क्रोधकृत्कर्ता³¹⁵ विश्वबाहुः³¹⁶ महीधरः³¹⁷ ॥
+
+**IAST**
+
+iṣṭo 'viśiṣṭaḥ śiṣṭeṣṭaḥ śikhaṇḍī nahuṣo vṛṣaḥ |
+krodhahā krodhakṛt-kartā viśvabāhur mahīdharaḥ ||
+
+**Names**
+
+308. **Iṣṭaḥ** — The Beloved One; the One who is the nature of supreme bliss.
+309. **Aviśiṣṭaḥ** — The One who dwells equally in all beings.
+310. **Śiṣṭeṣṭaḥ** — The Beloved of the wise and spiritually discerning.
+311. **Śikhaṇḍī** — The One adorned with a peacock feather.
+312. **Nahuṣaḥ** — The One who binds all beings through Māyā.
+313. **Vṛṣaḥ** — The Embodiment of Dharma.
+314. **Krodhahā** — The Destroyer of anger in the virtuous.
+315. **Krodhakṛt-kartā** — The One who causes anger to arise in the wicked.
+316. **Viśvabāhuḥ** — The One whose arms extend throughout the universe; the Support of all.
+317. **Mahīdharaḥ** — The Supporter of the Earth; the One who receives all worship.
+
+---
+
+### श्लोक ३५ — Verse 35
+
+अच्युतः³¹⁸ प्रथितः³¹⁹ प्राणः³²⁰ प्राणदः³²¹ वासवानुजः³²² ।
+अपांनिधिः³²³ अधिष्ठानम्³²⁴ अप्रमत्तः³²⁵ प्रतिष्ठितः³²⁶ ॥
+
+**IAST**
+
+acyutaḥ prathitaḥ prāṇaḥ prāṇado vāsavānujaḥ |
+apāṃ nidhiḥ adhiṣṭhānam apramattaḥ pratiṣṭhitaḥ ||
+
+**Names**
+
+318. **Acyutaḥ** — The Infallible One; the One free from all transformation.
+319. **Prathitaḥ** — The Famous One; the One renowned through the creation of the worlds.
+320. **Prāṇaḥ** — The Life Principle; the One who sustains all beings.
+321. **Prāṇadaḥ** — The Giver of life and vital energy.
+322. **Vāsavānujaḥ** — The Younger Brother of Indra, born as Vāmana.
+323. **Apāṃ nidhiḥ** — The Ocean; the Reservoir of waters.
+324. **Adhiṣṭhānam** — The Foundation and Support of all existence.
+325. **Apramattaḥ** — The Ever-vigilant One; the One who never neglects His duties.
+326. **Pratiṣṭhitaḥ** — The One established in His own greatness.
+
+---
+
+### श्लोक ३६ — Verse 36
+
+स्कन्दः³²⁷ स्कन्दधरः³²⁸ धुर्यः³²⁹ वरदः³³⁰ वायुवाहनः³³¹ ।
+वासुदेवः³³² बृहद्भानुः³³³ आदिदेवः³³⁴ पुरन्दरः³³⁵ ॥
+
+**IAST**
+
+skandaḥ skandadharo dhuryo varado vāyuvāhanaḥ |
+vāsudevo bṛhadbhānur ādidevaḥ purandaraḥ ||
+
+**Names**
+
+327. **Skandaḥ** — The One who drives and moves all things, like the wind.
+328. **Skandadharaḥ** — The Supporter of Skanda; the Upholder of the righteous path.
+329. **Dhuryaḥ** — The One who bears the burden of the universe and all beings.
+330. **Varadaḥ** — The Bestower of boons.
+331. **Vāyuvāhanaḥ** — The One who directs and sustains the cosmic winds.
+332. **Vāsudevaḥ** — The One who dwells in all beings and pervades the universe.
+333. **Bṛhadbhānuḥ** — The One of immense radiance and brilliance.
+334. **Ādidevaḥ** — The Primordial Deity; the Source of all Devas.
+335. **Purandaraḥ** — The Destroyer of the cities and strongholds of the enemies of the Devas.
+
+---
